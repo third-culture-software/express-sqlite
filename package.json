@@ -27,7 +27,8 @@
   "scripts": {
     "test": "node --test test/test.js",
     "lint": "oxlint",
-    "lint:fix": "oxlint --fix"
+    "lint:fix": "oxlint --fix",
+    "prepublishOnly" : "npm run lint && npm test"
   },
   "devDependencies": {
     "express-session": "^1.19.0",
