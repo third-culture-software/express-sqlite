@@ -1,27 +1,43 @@
 {
-  "name": "express-sqlite",
-  "description": "A native sqlite session store for Express",
+  "name": "@third-culture-software/express-sqlite",
   "version": "0.0.1",
+  "description": "A native sqlite session store for Express",
+  "keywords": [
+    "sqlite",
+    "express",
+    "session",
+    "management"
+  ],
+  "homepage": "https://github.com/third-culture-software/express-sqlite#readme",
+  "bugs": {
+    "url": "https://github.com/third-culture-software/express-sqlite/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/third-culture-software/express-sqlite.git"
+  },
+  "license": "MIT",
   "author": "Jonathan Niles",
+  "type": "commonjs",
   "main": "lib/express-sqlite",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
   "scripts": {
     "test": "node --test test/test.js",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix"
   },
-  "peerDependencies": {
-    "express-session": "^1.19.0"
-  },
   "devDependencies": {
     "express-session": "^1.19.0",
     "oxlint": "^1.98.0"
   },
+  "peerDependencies": {
+    "express-session": "^1.19.0"
+  },
   "engines": {
     "node": "v26.15.0"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/third-culture-software/express-sqlite.git"
   },
   "licenses": [
     {
