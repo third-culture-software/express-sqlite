@@ -1,11 +1,11 @@
-# Connect SQLite3
+# Express SQLite
 
-connect-sqlite3 is a SQLite3 session store modeled after the TJ's connect-redis store.
+express-sqlite is a SQLite3 session store modeled after the TJ's connect-redis store.
 
 
 ## Installation
 ```sh
-	  $ npm install connect-sqlite3
+	  $ npm install @thirdculturesoftware/express-sqlite
 ```
 
 ## Options
@@ -16,12 +16,12 @@ connect-sqlite3 is a SQLite3 session store modeled after the TJ's connect-redis 
   - `createDirIfNotExists='false'` Directory `dir` is created recursively if it doesn't exist (only used when `db` is a filename)
   - `concurrentDB='false'` Enables [WAL](https://www.sqlite.org/wal.html) mode (defaults to false)
 
-`db` can be either a filename, in which case connect-sqlite3 opens (and creates, if needed) the database itself using [`sqlite3`](https://www.npmjs.com/package/sqlite3) — install it with `npm install sqlite3` if it isn't already a dependency of your project — or an already-initialized database connection object, in which case your application is responsible for creating and managing that connection.
+`db` can be either a filename, in which case express-sqlite opens (and creates, if needed) the database itself using [`sqlite3`](https://www.npmjs.com/package/sqlite3) — install it with `npm install sqlite3` if it isn't already a dependency of your project — or an already-initialized database connection object, in which case your application is responsible for creating and managing that connection.
 
 ## Usage
 ```js
     var connect = require('connect'),
-        SQLiteStore = require('connect-sqlite3')(connect);
+        SQLiteStore = require('express-sqlite')(connect);
 
     connect.createServer(
       connect.cookieParser(),
@@ -31,11 +31,11 @@ connect-sqlite3 is a SQLite3 session store modeled after the TJ's connect-redis 
   with express
 ```js
     3.x:
-    var SQLiteStore = require('connect-sqlite3')(express);
+    var SQLiteStore = require('express-sqlite')(express);
 
     4.x:
     var session = require('express-session');
-    var SQLiteStore = require('connect-sqlite3')(session);
+    var SQLiteStore = require('express-sqlite')(session);
 
     app.configure(function() {
       app.set('views', __dirname + '/views');
@@ -56,7 +56,7 @@ connect-sqlite3 is a SQLite3 session store modeled after the TJ's connect-redis 
 ```js
     var session = require('express-session'),
         sqlite3 = require('sqlite3'),
-        SQLiteStore = require('connect-sqlite3')(session);
+        SQLiteStore = require('express-sqlite')(session);
 
     var dbConnection = new sqlite3.Database('./sessions.db');
 

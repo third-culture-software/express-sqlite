@@ -1,38 +1,31 @@
 {
-  "name": "connect-sqlite3",
-  "description": "SQLite3 session store for Connect",
-  "version": "0.9.18",
-  "author": "David Feinberg",
-  "main": "lib/connect-sqlite3",
+  "name": "express-sqlite",
+  "description": "A native sqlite session store for Express",
+  "version": "0.0.1",
+  "author": "Jonathan Niles",
+  "main": "lib/express-sqlite",
   "scripts": {
-    "test": "mocha test/test.js"
+    "test": "node --test test/test.js",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix"
   },
   "peerDependencies": {
-    "express-session": "^1.0.0"
-  },
-  "optionalDependencies": {
-    "sqlite3": "^5.0.0"
+    "express-session": "^1.19.0"
   },
   "devDependencies": {
-    "connect": ">=1.0.0",
-    "express-session": "^1.18.1",
-    "mocha": "^2.3.4",
-    "should": "^8.2.0",
-    "sqlite3": "^5.1.7"
+    "express-session": "^1.19.0",
+    "oxlint": "^1.98.0"
   },
   "engines": {
-    "node": ">=0.4.x"
+    "node": "v26.15.0"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/rawberg/connect-sqlite3.git"
+    "url": "https://github.com/third-culture-software/express-sqlite.git"
   },
   "licenses": [
     {
       "type": "MIT"
     }
-  ],
-  "allowScripts": {
-    "sqlite3@5.1.7": true
-  }
+  ]
 }
